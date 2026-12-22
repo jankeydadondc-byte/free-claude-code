@@ -40,7 +40,7 @@ voice = [
 ]
 voice_local = [
     "torch>=2.12.1",
-    "transformers>=5.13.0",
+    "transformers>=5.25.0",
     "accelerate>=1.14.0",
     "librosa>=0.10.0",
 ]
